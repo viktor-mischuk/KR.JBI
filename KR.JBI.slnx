@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KR.JBI/KR.JBI.csproj" />
+  <Project Path="KRTest/KRTest.csproj" Id="570c81fe-6b59-4fef-82d4-4ead97d2817d" />
+</Solution>
